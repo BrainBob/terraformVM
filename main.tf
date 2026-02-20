@@ -9,8 +9,8 @@ terraform {
 
 provider "vmworkstation" {
   endpoint = "http://localhost:8697/api"
-  username = "noname"
-  password = "Borman6881!"
+  username = ""
+  password = ""
   https    = false
   debug    = "NONE"
 }
